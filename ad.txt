@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر العطور</title>
+    <style>
+        body {
+            font-family: "Tahoma", sans-serif;
+            margin: 0;
+            background:#f7f7f7;
+        }
+        header {
+            background: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            margin-top: 30px;
+        }
+        .product {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px #ccc;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .product img {
+            width: 160px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .product button {
+            background: #000;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .product button:hover {
+            background: #444;
+        }
+        footer {
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    متجر العطور الفاخر
+</header>
+
+<div class="container">
+    <!-- Product 1 -->
+    <div class="product">
+        <img src="https://i.imgur.com/b7dI3wG.jpeg" alt="Perfume 1">
+        <div>
+            <h2>عطر رجالي فاخر</h2>
+            <p>رائحة خشبية منعشة تناسب جميع الأوقات.</p>
+            <p><strong>السعر: 150 ريال</strong></p>
+            <button onclick="order('عطر رجالي فاخر')">اطلب الآن</button>
+        </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product">
+        <img src="https://i.imgur.com/mO3c3Nk.jpeg" alt="Perfume 2">
+        <div>
+            <h2>عطر نسائي مميز</h2>
+            <p>خليط من الزهور والفانيليا يدوم طويلاً.</p>
+            <p><strong>السعر: 180 ريال</strong></p>
+            <button onclick="order('عطر نسائي مميز')">اطلب الآن</button>
+        </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product">
+        <img src="https://i.imgur.com/8yUXIx1.jpeg" alt="Perfume 3">
+        <div>
+            <h2>عطر للجنسين</h2>
+            <p>لمسة فاخرة تناسب الجميع.</p>
+            <p><strong>السعر: 160 ريال</strong></p>
+            <button onclick="order('عطر للجنسين')">اطلب الآن</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    جميع الحقوق محفوظة © 2025
+</footer>
+
+<script>
+function order(productName) {
+    let phone = "YOUR_PHONE_NUMBER"; // ضع رقم WhatsApp هنا
+    let message = "مرحباً، أرغب في طلب: " + productName;
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`);
+}
+</script>
+
+</body>
+</html>
